@@ -1,0 +1,11 @@
+# Optimized requirements file for dashboard deployment
+# Excludes heavy training libraries like PyTorch, Prophet, XGBoost, and SHAP
+# as the dashboard loads pre-calculated CSV results.
+# Python 3.12 is required (pinned via runtime.txt) — pandas/numpy do not
+# have pre-built wheels for Python 3.14 and will fail to compile from source.
+
+streamlit==1.35.0
+pandas==2.2.3
+numpy==2.0.2
+plotly==5.24.1
+openpyxl==3.1.5
