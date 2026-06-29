@@ -18,8 +18,14 @@ git clone https://github.com/Trushar30/RetailPulse.git
 cd RetailPulse
 python -m venv .venv
 source .venv/bin/activate
+
+# For running the dashboard only (lightweight dependencies):
 pip install -r requirements.txt
+
+# OR for rebuilding models / running the notebooks (includes PyTorch, Prophet, etc.):
+pip install -r requirements-dev.txt
 ```
+
 
 ## Run the dashboard
 
